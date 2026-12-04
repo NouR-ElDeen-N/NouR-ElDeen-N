@@ -52,6 +52,14 @@ I also have a **backend development background**, which helps me think about dat
 
 <img src="./assets/sections/selected-work.svg" alt="Selected Work" height="43" />
 
+### SUPERSTORE — Retail Performance & Profitability Intelligence
+*Power BI · Power Query · DAX · PBIP*
+
+An independent retail BI case study based on four annual workbooks and 9,994 order-line records (2014–2017).
+
+- Designed the analytical model and measures, including composite product identities, profit decomposition, whole-order profitability and customer loss-recovery cohorts; directed AI-assisted implementation and validated results.
+- Designed an interactive discount-policy simulator with sensitivity and break-even analysis under hypothetical demand elasticity assumptions, separating historical evidence from modeled outcomes.
+
 ### CENTRIVA — Retail Intelligence Dashboard
 *Power BI · Power Query · DAX · Retail Analytics*
 
