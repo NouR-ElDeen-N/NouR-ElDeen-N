@@ -7,6 +7,10 @@
 <p align="center">Turning business data into reliable metrics, meaningful insights, and practical analytical solutions.</p>
 
 <p align="center">
+  <a href="https://noureldin.pages.dev/"><img alt="View Portfolio" src="https://img.shields.io/badge/View%20Portfolio-E4BF7C?style=for-the-badge&logo=googlechrome&logoColor=24252B" /></a>
+</p>
+
+<p align="center">
   <img src="./assets/badges/power-bi.svg" alt="Power BI" height="34" />
   <img src="./assets/badges/excel.svg" alt="Excel" height="34" />
   <img src="./assets/badges/power-query.svg" alt="Power Query" height="34" />
@@ -68,6 +72,8 @@ A retail analytics project covering revenue growth, customers, products, margins
 - Investigated the drivers behind the large revenue increase in 2018. About **92.5% of the increase** was associated with 11 existing stores that had no recorded sales in the available 2017 data — not necessarily new store openings.
 - Explored customer cohorts, markets, brands, and product performance, then turned the findings into recommendations.
 
+[View Project](https://noureldin.pages.dev/projects/centriva-hypermarket)
+
 ### SALLA — Call Center Performance Analytics
 *Power BI · Power Query · DAX · Data Modeling*
 
@@ -76,6 +82,8 @@ An analysis of call center performance across three projects from February to Ap
 - Prepared the data, checked its quality, built the model, and developed performance measures — including a **weighted Average Speed of Answer (ASA)**.
 - Investigated unusual March observations and compared days with similar call volumes but different response performance. The results showed why call volume alone was not enough to explain the differences.
 
+[View Project](https://noureldin.pages.dev/projects/salla-call-center-analytics)
+
 ### MISUO — Furniture Sales & Delivery Analytics
 *Excel · Power Query · Power Pivot · PivotTables · VBA*
 
@@ -83,6 +91,17 @@ An Excel analytics project using training data to examine furniture sales and de
 
 - Cleaned and standardized the data in Power Query, including removing **14 duplicate records**. Built an interactive Excel dashboard with PivotTables, a shared month filter, and VBA controls.
 - Looked beyond sales performance to delivery timing: **50% of deliveries with enough timing information** were on time (42 of 84). That distinction mattered when defining the delivery KPI.
+
+[View Project](https://noureldin.pages.dev/projects/misuo)
+
+### Adidas — U.S. Sales Performance Analysis
+*Power BI · Power Query · DAX · Sales Analytics*
+
+An independent Power BI analysis of a public Adidas U.S. sales practice dataset for 2020–2021. I analyzed sales growth, units sold, average selling price (ASP), operating profit, product performance, retailers, sales channels, and geography using Power Query, DAX, and interactive report features such as decomposition trees, drill-through, tooltips, and bookmarks.
+
+A later data-quality review identified inconsistencies between recorded sales and unit-price-times-quantity calculations. I revised the affected financial measures under a documented assumption while preserving the original source values for traceability. The analysis then distinguished the contributions of sales volume, within-channel ASP changes, and channel mix to the observed performance.
+
+[View Project](https://noureldin.pages.dev/projects/adidas)
 
 ### Inventory Management System
 *PostgreSQL · NestJS · TypeScript · System Design*
@@ -93,8 +112,12 @@ An Excel analytics project using training data to examine furniture sales and de
 - Designed a separation between the **stock movement ledger** (history) and **current stock balances** (operational state).
 - Backend implementation is collaborative and follows the defined business rules and engineering contracts.
 
+[View Project](https://noureldin.pages.dev/projects/inventory-management-system)
+
 ---
 
 <img src="./assets/sections/connect.svg" alt="Connect" height="43" />
 
 I'm open to freelance and remote work in **Data Analytics** and **Business Intelligence**. My LinkedIn is available in the social links on this GitHub profile.
+
+[Portfolio](https://noureldin.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/nour-eldeen-ab17a640a)
