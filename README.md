@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-24252B?style=flat-square&logo=python&logoColor=E4BF7C&labelColor=24252B&color=24252B" />
+  <img alt="Python (learning)" src="https://img.shields.io/badge/Python%20%28learning%29-24252B?style=flat-square&logo=python&logoColor=E4BF7C&labelColor=24252B&color=24252B" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-24252B?style=flat-square&logo=typescript&logoColor=E4BF7C&labelColor=24252B&color=24252B" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-24252B?style=flat-square&logo=javascript&logoColor=E4BF7C&labelColor=24252B&color=24252B" />
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-24252B?style=flat-square&logo=nodedotjs&logoColor=E4BF7C&labelColor=24252B&color=24252B" />
@@ -39,6 +39,18 @@ I'm a Data Analyst working across data preparation, analysis, and reporting. I l
 I mainly work with **Power BI, Excel, and SQL**. My portfolio includes retail, customer service, and inventory projects, each with its own questions and technical challenges.
 
 I also have a **backend development background**, which helps me think about database design, business rules, and the systems behind the data. I'm currently improving my Python skills and learning more about analytics engineering and data engineering.
+
+---
+
+## Work With Me
+
+I help businesses make sense of their data and build reports they can use in day-to-day decisions.
+
+- **Power BI dashboards:** Data preparation, modeling, DAX measures, and interactive reports.
+- **Excel reporting:** Data cleaning, Power Query, PivotTables, and repeatable reports.
+- **Business analysis & SQL:** Sales, profitability, service and inventory analysis, data validation, and KPI design.
+
+[Discuss your project by email](mailto:noureldeen.nn1@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/nour-eldeen-ab17a640a)
 
 ---
 
@@ -61,8 +73,10 @@ I also have a **backend development background**, which helps me think about dat
 
 An independent retail BI case study based on four annual workbooks and 9,994 order-line records (2014–2017).
 
-- Designed the analytical model and measures, including composite product identities, profit decomposition, whole-order profitability and customer loss-recovery cohorts; directed AI-assisted implementation and validated results.
+- Designed the analytical model and measures, including composite product identities, profit decomposition, whole-order profitability and customer loss-recovery cohorts, and validated the results.
 - Designed an interactive discount-policy simulator with sensitivity and break-even analysis under hypothetical demand elasticity assumptions, separating historical evidence from modeled outcomes.
+
+[View Project](https://noureldin.pages.dev/projects/superstore)
 
 ### CENTRIVA — Retail Intelligence Dashboard
 *Power BI · Power Query · DAX · Retail Analytics*
@@ -118,6 +132,6 @@ A later data-quality review identified inconsistencies between recorded sales an
 
 <img src="./assets/sections/connect.svg" alt="Connect" height="43" />
 
-I'm open to freelance and remote work in **Data Analytics** and **Business Intelligence**. My LinkedIn is available in the social links on this GitHub profile.
+I'm open to freelance and remote work in **Data Analytics** and **Business Intelligence**. Tell me what you're trying to understand or improve, and we can discuss the data and scope.
 
-[Portfolio](https://noureldin.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/nour-eldeen-ab17a640a)
+[Portfolio](https://noureldin.pages.dev/) · [Email Me](mailto:noureldeen.nn1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nour-eldeen-ab17a640a)
